@@ -1,0 +1,279 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  Background : #eaf6ff;
+  
+}
+ .welcome-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #eaf6ff;
+}
+
+.welcome-card {
+  text-align: center;
+  padding: 40px;
+  border-radius: 15px;
+}
+
+h2 {
+  color: #333;
+  margin-bottom: 30px;
+}
+
+button {
+  display: inline-block;
+  border-radius: 4px;
+  background-color: #3d405b;
+  border: none;
+  color: #ffffff;
+  text-align: center;
+  font-size: 17px;
+  padding: 16px;
+  width: 180px;
+  transition: all 0.5s;
+  cursor: pointer;
+  margin: 5px;
+}
+
+button span {
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  transition: 0.5s;
+}
+
+button span:after {
+  content: "»";
+  position: absolute;
+  opacity: 0;
+  top: 0;
+  right: -15px;
+  transition: 0.5s;
+}
+
+button:hover span {
+  padding-right: 15px;
+}
+
+button:hover span:after {
+  opacity: 1;
+  right: 0;
+}
+
+/* Register Page Styles */
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #eaf6ff;
+  padding: 40px;
+}
+
+.register-card {
+  background: rgb(156, 192, 247);
+  width: 500px;
+  max-width: 90%;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.register-card h2 {
+  text-align: center;
+  margin-bottom: 15px;  
+  color: #0d3b66;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.register-card label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+  text-align: left;
+}
+
+.register-card input,
+.register-card select,
+.register-card textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 8px;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  box-sizing: border-box;
+  background: white;
+  color: #333;
+  font-size: 15px;
+}
+
+.register-card textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.register-card button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background-color: #0d6efd;
+  color: white;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-card button:hover {
+  background-color: #0b5ed7;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: -10px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+/* token page styles */
+.token-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #eaf6ff;
+}
+
+.token-card {
+  background: white;
+  width: 450px;
+  max-width: 90%;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.token-card h2 {
+  color: #198754;
+  margin-bottom: 20px;
+}
+
+.token-card p {
+  margin: 12px 0;
+  font-size: 16px;
+}
+
+.token-card button {
+  /* width: 100%;
+  margin-top: 20px;
+  background-color: #0d6efd; */
+   width: 100%;
+  padding: 12px;
+  border: none;
+  background-color: #0d6efd;
+  color: white;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Admin Page Styles */
+.admin-container {
+  min-height: 100vh;
+  background: #eaf6ff;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+.admin-card {
+  width: 100%;
+  max-width: 1100px;
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.admin-card h2 {
+  text-align: center;
+  color: #0d3b66;
+  margin-bottom: 20px;
+}
+
+.patient-count {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.patient-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.patient-table th {
+  background: #0d6efd;
+  color: white;
+  padding: 14px;
+  text-align: left;
+}
+
+.patient-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.patient-table tr:nth-child(even) {
+  background: #f8fbff;
+}
+
+.patient-table tr:hover {
+  background: #e9f4ff;
+}
+
+@media (max-width: 768px) {
+  .admin-card {
+    padding: 15px;
+  }
+
+  .patient-table {
+    font-size: 14px;
+  }
+
+  .patient-table th,
+  .patient-table td {
+    padding: 8px;
+  }
+}
+.filter-container {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.filter-container input,
+.filter-container select {
+  width: 220px;
+  height: 42px;
+  padding: 10px;
+  background: white;
+  color: black;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
